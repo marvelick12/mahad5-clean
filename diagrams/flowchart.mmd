@@ -1,0 +1,12 @@
+flowchart TD
+    A([Mulai]) --> B[Buka Dashboard]
+    B --> C[Pilih Santri / Filter Kelas]
+    C --> D[Input Penilaian Skor 1-4]
+    D --> E{Skor Valid?}
+    E -- Tidak --> D
+    E -- Ya --> F[Simpan Nilai ke Database]
+    F --> G[Catat Capaian Quran & Hafalan]
+    G --> H[Presensi Ibadah Harian]
+    H --> I[Lihat Grafik & Analisis]
+    I --> J[Cetak Rapor / Laporan]
+    J --> K([Selesai])

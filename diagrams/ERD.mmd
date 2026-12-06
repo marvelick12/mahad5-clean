@@ -1,0 +1,55 @@
+erDiagram
+    SANTRI ||--o{ NILAI : "memiliki"
+    PARAMETER ||--o{ NILAI : "dinilai"
+    SANTRI ||--|| CAPAIAN_QURAN : "memiliki"
+    SANTRI ||--o{ PRESTASI : "mencatat"
+    SANTRI ||--o{ HABITUASI : "menjalankan"
+
+    SANTRI {
+        int id PK
+        text kode_santri
+        text nis
+        text nama
+        text kelas
+        text kamar
+        text klaster
+        text guru_id
+    }
+    PARAMETER {
+        text kode PK
+        text hewan
+        text aspek
+        text indikator
+        text skala
+    }
+    NILAI {
+        int id PK
+        int santri_id FK
+        text kode_param FK
+        real pretest
+        real posttest
+        real final
+    }
+    CAPAIAN_QURAN {
+        int id PK
+        int santri_id FK
+        text tahsin
+        int nilai_tahsin
+        text mutqin_juz
+        int total_juz
+    }
+    PRESTASI {
+        int id PK
+        int santri_id FK
+        text jenis
+        text judul
+        text tanggal
+    }
+    HABITUASI {
+        int id PK
+        int santri_id FK
+        text tanggal
+        int shalat_subuh
+        int shalat_tahajud
+        int puasa_sunnah
+    }

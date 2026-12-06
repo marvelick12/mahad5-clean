@@ -1,0 +1,4 @@
+backend/smartmahad.db
+backend/__pycache__/
+frontend/node_modules/
+*.pyc
