@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ma'had 5.0 — Pembinaan & Pengukuran</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="logo">M5</span> Ma'had 5.0 <small>Pembinaan &amp; Pengukuran Santri</small></div>
+  <div id="ringkasan" class="stats"></div>
+</header>
+
+<main class="wrap">
+  <section class="panel">
+    <h2>Modul Pembinaan</h2>
+    <div id="modulList" class="modul-grid"></div>
+  </section>
+
+  <section class="panel" id="detailPanel" hidden>
+    <h2 id="detailTitle">Detail Modul</h2>
+    <div class="tabs">
+      <button class="tab active" data-tab="parameter">Parameter</button>
+      <button class="tab" data-tab="ayat">Ayat</button>
+      <button class="tab" data-tab="santri">Santri &amp; Skor</button>
+      <button class="tab" data-tab="ngain">N-Gain</button>
+    </div>
+    <div id="tab-parameter" class="tab-body"></div>
+    <div id="tab-ayat" class="tab-body" hidden></div>
+    <div id="tab-santri" class="tab-body" hidden></div>
+    <div id="tab-ngain" class="tab-body" hidden></div>
+  </section>
+</main>
+
+<footer class="foot">Ma'had 5.0 &middot; Versi Kode Rapi &middot; XII PPLG 2026</footer>
+<script src="app.js"></script>
+</body>
+</html>
